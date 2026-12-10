@@ -1,8 +1,0 @@
-library(snpR)
-genotypes <- format_snps(stickSNPs, "sn", interpolate = FALSE)
-chromosomes <- genotypes$chr
-genotypes <- genotypes[,-c(1:2)]
-
-lengths <- 1:length(unique(chromosomes))*1e6
-
-ReturnLDNE(genotypes, chromosome_ids = chromosomes, populations = sample.meta(stickSNPs)$pop, chromosome_lengths = lengths)
