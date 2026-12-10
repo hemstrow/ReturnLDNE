@@ -1,0 +1,6 @@
+## draft code for calculating Ce = effective # of chromosomes
+## user must input a  vector of relative chromosome sizes
+Csize = 1:10 ## simple example
+CsizeX = Csize/sum(Csize)
+Ce = 1/sum(CsizeX^2)
+Ce
