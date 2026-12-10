@@ -25,6 +25,10 @@
 #' @param seed numeric, default 42. Seed for random selection of SNPs.
 #' @param replace_negatives logical, default TRUE. If TRUE, negative Ne values
 #'   and confidence limits will be converted to Inf (too high to estimate).
+#'   
+#' @export
+#' @author William Hemstrom
+#' @author Robin Waples
 ReturnLDNE <- function(genotypes, chromosome_ids = NULL, populations = NULL, chromosome_lengths, confidence_limit = .95,
                        pcrit = 0.3, nsnps = 10000, par = 1, seed = 42,
                        replace_negatives = TRUE){
